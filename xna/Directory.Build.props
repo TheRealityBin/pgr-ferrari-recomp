@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <NoWarn>CS0067;CS0649;CS0169;CS0414;CS1591</NoWarn>
+    <!-- match the assembly identity the Zune game was compiled against -->
+    <AssemblyVersion>3.1.0.0</AssemblyVersion>
+    <FileVersion>3.1.0.0</FileVersion>
+    <Deterministic>true</Deterministic>
+    <Product>PGR Ferrari Edition PC port - XNA 3.1 compatibility layer</Product>
+  </PropertyGroup>
+</Project>

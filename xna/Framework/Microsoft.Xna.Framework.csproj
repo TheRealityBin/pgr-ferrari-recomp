@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>Microsoft.Xna.Framework</AssemblyName><RootNamespace>Microsoft.Xna.Framework</RootNamespace></PropertyGroup>
+</Project>

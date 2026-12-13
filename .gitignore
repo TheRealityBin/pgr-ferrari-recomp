@@ -1,0 +1,27 @@
+# game files - never commit these
+game/
+gametitle/
+*.zcp
+PGRZune.exe
+Microsoft.Xna.Zune.dll
+Content/
+*.xnb
+
+# build output
+out/
+dist/
+obj/
+bin/
+*.so
+*.dll
+*.exe
+*.zip
+
+# local downloads (see README "Building from source")
+third_party/sdl2/
+
+# runtime output
+pgr.ini
+pgr.log
+zdk.log
+captures/

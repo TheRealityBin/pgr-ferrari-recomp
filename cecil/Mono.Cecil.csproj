@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Mono.Cecil (MIT, github.com/jbevain/cecil) built from vendored source; used for load-time patches. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>Mono.Cecil</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefineConstants>$(DefineConstants);NET_CORE</DefineConstants>
+    <NoWarn>$(NoWarn);CS0618;CS1591;SYSLIB0003;SYSLIB0021;SYSLIB0023;CA1416;CS8632</NoWarn>
+    <Nullable>disable</Nullable>
+    <SignAssembly>false</SignAssembly>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../third_party/cecil/ProjectInfo.cs" />
+    <Compile Include="../third_party/cecil/Mono/*.cs" />
+    <Compile Include="../third_party/cecil/Mono.Cecil/*.cs" />
+    <Compile Include="../third_party/cecil/Mono.Cecil.Cil/*.cs" />
+    <Compile Include="../third_party/cecil/Mono.Cecil.Metadata/*.cs" />
+    <Compile Include="../third_party/cecil/Mono.Cecil.PE/*.cs" />
+    <Compile Include="../third_party/cecil/Mono.Collections.Generic/*.cs" />
+    <Compile Include="../third_party/cecil/Mono.Security.Cryptography/*.cs" />
+  </ItemGroup>
+</Project>
